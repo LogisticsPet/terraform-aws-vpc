@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Deprecated and archived.** This repository is no longer maintained or deployed.
+> The platform is now managed with CloudFormation, Flux and Crossplane, starting from
+> [core-bootstrap](https://github.com/LogisticsPet/core-bootstrap).
+> See the [documentation](https://docs.logisticsonline.nl).
+
 ![ci](https://github.com/MikalaiYatsyna/terraform-aws-vpc/actions/workflows/ci.yml/badge.svg?branch=main)
 ![lint](https://github.com/MikalaiYatsyna/terraform-aws-vpc/actions/workflows/lint.yml/badge.svg?branch=main)
 ![sec](https://github.com/MikalaiYatsyna/terraform-aws-vpc/actions/workflows/tfsec.yml/badge.svg?branch=main)
